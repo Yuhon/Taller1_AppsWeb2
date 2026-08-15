@@ -1,0 +1,26 @@
+<body>
+    <section class="inicio">
+        <h1>Catálogo de heroes</h1>
+    </section>
+
+
+    <div class="heroes-grid">
+        @for (heroe of heroes(); track heroe.id) {
+        <div class="heroe-tarjeta">
+            <img [src]="heroe.images.md" [alt]="heroe.name">
+            <p>
+                Nombre: {{heroe.name}} <br> 
+                Genero: {{heroe.appearance.gender}}<br>
+                Raza: {{heroe.appearance.race}} <br>
+                Color de ojos: {{heroe.appearance.eyeColor}} 
+                Color de pelo: {{heroe.appearance.hairColor}} 
+            </p>
+            <p></p>
+        </div>
+        }
+    </div>
+
+
+
+
+</body>

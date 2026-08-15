@@ -1,0 +1,38 @@
+.inicio{
+    background-image: url(https://i.pinimg.com/1200x/1a/ee/09/1aee0940114bc4bb03c35ea37599d655.jpg);
+    background-repeat: no-repeat; /* Evita que se repita */
+    background-size: cover; /* Expande la imagen para cubrir todo el área */
+    background-position: center; /* La centra en la pantalla */
+    height: 460px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inicio h1 {
+    color: aliceblue;
+    font-size: 50px;
+}
+
+.info {
+    flex: 1;
+    justify-content: center;
+    padding: 0 15%;
+    margin: 10px;
+}
+
+.info h1{
+    text-transform: uppercase;
+    font-size: 40px;
+}
+
+.info p{
+    margin: 20px 0;
+    font-size: 20px;
+}
+
+.info h2 {
+    text-transform: uppercase;
+    font-size: 30px;
+}

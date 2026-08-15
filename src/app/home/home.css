@@ -1,0 +1,35 @@
+.inicio{
+    background-image: url(https://i.pinimg.com/1200x/b4/91/a5/b491a504a2c5714dc218349d7c8632ca.jpg);
+
+    background-position: center; /* La centra en la pantalla */
+    height: 400px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inicio h1 {
+    color: aliceblue;
+    font-size: 50px;
+}
+
+.panel {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: aliceblue;
+}
+
+.panel img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px; 
+    margin: 40px;
+    transition: transform 0.3s ease;
+}
+
+.panel img:hover{
+    transform: scale(1.1);
+}

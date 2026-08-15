@@ -1,0 +1,55 @@
+.inicio{
+    background-image: url(https://i.pinimg.com/1200x/a6/74/5b/a6745bbf4647a4026d61e3d9ccdd3ca2.jpg);
+    background-repeat: no-repeat; /* Evita que se repita */
+    background-size: cover; /* Expande la imagen para cubrir todo el área */
+    background-position: center top; /* La centra en la pantalla */
+    height: 370px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inicio h1 {
+    color: aliceblue;
+    font-size: 50px;
+}
+
+.heroes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.heroe-tarjeta {
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.heroe-tarjeta:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.heroe-tarjeta img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.heroe-tarjeta p {
+    margin: 0;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}

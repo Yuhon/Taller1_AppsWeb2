@@ -1,0 +1,35 @@
+.footer {
+  background-color: #333; /* Fondo negro */
+  color: white; /* Texto blanco */
+  padding: 20px; /* Espacio interno general */
+  font-size: 14px; /* Tamaño de letra */
+}
+
+.footer-top {
+  display: flex;
+  justify-content: center;
+  gap: 200px;
+  margin-bottom: 10px;
+}
+
+.footer-izq img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.footer-izq,.footer-izq2, .footer-mid, .footer-der {
+  flex: 0 0 auto; /* Cada bloque ocupa espacio*/
+}
+
+.icons img {
+  width: 30px; /* Tamaño de los íconos */
+  margin: 5px; /* Espacio entre ellos */
+  cursor: pointer; /* Cambia el cursor al pasar */
+}
+
+.footer-bottom {
+  text-align: center; /* Centra el texto inferior */
+  border-top: 1px solid #444; /* Línea separadora arriba */
+  padding-top: 10px; /* Espacio encima del texto */
+}

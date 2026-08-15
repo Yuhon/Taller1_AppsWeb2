@@ -1,0 +1,53 @@
+<div class="franja-horizontal"></div>
+
+<section class="formulario">
+    <div style="margin-top: 10px;">
+        <h1>Registrarse</h1>
+        <form [formGroup]="profileForm" (ngSubmit)="enviar()">
+            <label>Nombre</label>
+            <input formControlName="name" type="text" placeholder="Ingrese su nombre" 
+            minlength="2"
+            >
+
+            <label>Email</label>
+            <input formControlName="email" type="email" placeholder="Ingrese su email"
+            >
+
+            <label>Edad</label>
+            <input formControlName="age" type="number" placeholder="Ingrese su edad"
+            min="18"
+            >
+
+            <label>Dirección</label>
+            <input formControlName="address" type="text" placeholder="Ingrese su dirección"
+            maxlength="20"
+            >
+
+            <label>Teléfono</label>
+            <input formControlName="telefono" type="tel" placeholder="Ingrese su teléfono"
+            maxlength="10" minlength="10"
+            >
+
+            <label>Contraseña</label>
+            <input formControlName="password" type="password" placeholder="Ingrese su contraseña"
+            minlength="6"
+            >
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+    <div style="margin-top: 10px;">
+        <h1>Iniciar sesión</h1>
+        <form [formGroup]="loginForm" (ngSubmit)="enviarLogin()">
+            <label>Email</label>
+            <input formControlName="email" type="email" placeholder="Ingrese su email">
+
+            <label>Teléfono</label>
+            <input formControlName="password" type="tel" placeholder="Ingrese su contraseña">
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+</section>
+
+<div class="franja-horizontal"></div>
+
